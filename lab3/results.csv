@@ -1,0 +1,5 @@
+model,max_iters,parameters,best_iter,val_loss,time_seconds,task,accuracy,f1,ms_per_text
+minigpt_v1,500.0,2856000,499.0,7.10159969329834,20.980831146240234,text-generation,,,
+minigpt_v2,1000.0,2856000,999.0,6.619681739807129,39.5774028301239,text-generation,,,
+XLM-RoBERTa,,278045955,,,0.084626,sentiment-analysis,1.0,1.0,4.231281
+DistilBERT,,66955010,,,0.101929,sentiment-analysis,0.45,0.521739,5.096462
